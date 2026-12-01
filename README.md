@@ -424,12 +424,14 @@ pip install opentimestamps-client && ots verify seguranca/CHECKSUMS.sha256.ots -
 > (web-flow), compatível com a regra `signed-commits` deste repositório.
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Enviei commits para [portfolio-cavalcante](https://github.com/cavalcanteprofissional/portfolio-cavalcante)<br>
-2. ⬆️ Enviei commits para [linktree-cavalcante](https://github.com/cavalcanteprofissional/linktree-cavalcante)<br>
-3. ⬆️ Enviei commits para [sopro](https://github.com/cavalcanteprofissional/sopro)
+1. ⬆️ Enviei commits para [observatorio-sisu-ufc](https://github.com/cavalcanteprofissional/observatorio-sisu-ufc)<br>
+2. 🌿 Criei a branch `main` em [observatorio-sisu-ufc](https://github.com/cavalcanteprofissional/observatorio-sisu-ufc)<br>
+3. ⬆️ Enviei commits para [observatorio-sisu-ufc](https://github.com/cavalcanteprofissional/observatorio-sisu-ufc)<br>
+4. ⬆️ Enviei commits para [portfolio-cavalcante](https://github.com/cavalcanteprofissional/portfolio-cavalcante)<br>
+5. ⬆️ Enviei commits para [linktree-cavalcante](https://github.com/cavalcanteprofissional/linktree-cavalcante)
 <!--RECENT_ACTIVITY:end-->
 
-<sub>🕐 <!--RECENT_ACTIVITY:last_update--> Atualizado em 29/11/2026, 17:36 (BRT)</sub>
+<sub>🕐 <!--RECENT_ACTIVITY:last_update--> Atualizado em 30/11/2026, 23:20 (BRT)</sub>
 
 ---
 
