@@ -431,7 +431,7 @@ pip install opentimestamps-client && ots verify seguranca/CHECKSUMS.sha256.ots -
 5. ⬆️ Enviei commits para [linktree-cavalcante](https://github.com/cavalcanteprofissional/linktree-cavalcante)
 <!--RECENT_ACTIVITY:end-->
 
-<sub>🕐 <!--RECENT_ACTIVITY:last_update--> Atualizado em 02/12/2026, 07:56 (BRT)</sub>
+<sub>🕐 <!--RECENT_ACTIVITY:last_update--> Atualizado em 03/12/2026, 12:05 (BRT)</sub>
 
 ---
 
