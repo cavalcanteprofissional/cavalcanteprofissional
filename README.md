@@ -431,7 +431,7 @@ pip install opentimestamps-client && ots verify seguranca/CHECKSUMS.sha256.ots -
 5. ⬆️ Enviei commits para [observatorio-sisu-ufc](https://github.com/cavalcanteprofissional/observatorio-sisu-ufc)
 <!--RECENT_ACTIVITY:end-->
 
-<sub>🕐 <!--RECENT_ACTIVITY:last_update--> Atualizado em 10/12/2026, 00:12 (BRT)</sub>
+<sub>🕐 <!--RECENT_ACTIVITY:last_update--> Atualizado em 11/12/2026, 02:55 (BRT)</sub>
 
 ---
 
