@@ -424,14 +424,14 @@ pip install opentimestamps-client && ots verify seguranca/CHECKSUMS.sha256.ots -
 > (web-flow), compatível com a regra `signed-commits` deste repositório.
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Enviei commits para [portfolio-cavalcante](https://github.com/cavalcanteprofissional/portfolio-cavalcante)<br>
-2. 🌿 Criei a branch `feat/busca-fila-paridade-youtube` em [karaoke-flow](https://github.com/cavalcanteprofissional/karaoke-flow)<br>
-3. ⬆️ Enviei commits para [karaoke-flow](https://github.com/cavalcanteprofissional/karaoke-flow)<br>
-4. ⬆️ Enviei commits para [observatorio-sisu-ufc](https://github.com/cavalcanteprofissional/observatorio-sisu-ufc)<br>
-5. 🌿 Criei a branch `main` em [observatorio-sisu-ufc](https://github.com/cavalcanteprofissional/observatorio-sisu-ufc)
+1. ⬆️ Enviei commits para [sopro](https://github.com/cavalcanteprofissional/sopro)<br>
+2. ⬆️ Enviei commits para [portfolio-cavalcante](https://github.com/cavalcanteprofissional/portfolio-cavalcante)<br>
+3. 🌿 Criei a branch `feat/busca-fila-paridade-youtube` em [karaoke-flow](https://github.com/cavalcanteprofissional/karaoke-flow)<br>
+4. ⬆️ Enviei commits para [karaoke-flow](https://github.com/cavalcanteprofissional/karaoke-flow)<br>
+5. ⬆️ Enviei commits para [observatorio-sisu-ufc](https://github.com/cavalcanteprofissional/observatorio-sisu-ufc)
 <!--RECENT_ACTIVITY:end-->
 
-<sub>🕐 <!--RECENT_ACTIVITY:last_update--> Atualizado em 13/12/2026, 01:33 (BRT)</sub>
+<sub>🕐 <!--RECENT_ACTIVITY:last_update--> Atualizado em 14/12/2026, 00:48 (BRT)</sub>
 
 ---
 
