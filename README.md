@@ -240,7 +240,8 @@ Além de apresentação profissional, este repositório é também uma **infraes
 │   ├── ASSINATURA-....png + .asc       # obra autoral (tema claro) + assinatura GPG destacada
 │   └── ASSINATURA-...-NEGATIVA.png + .asc  # variante tema escuro + GPG
 ├── 📄 curriculo/
-│   └── cv_br_lucas_cavalcante.pdf + .asc   # currículo com PAdES visível na pág. 2 + GPG
+│   ├── cv_br_lucas_cavalcante.pdf + .asc   # currículo com PAdES visível na pág. 2 + GPG
+│   └── cv_br_lucas_cavalcante.docx         # fonte editável (sem assinatura própria; no manifesto)
 ├── 🐍 scripts/
 │   ├── verificar_provenancia.py        # auditoria independente (Python padrão, zero dependências)
 │   ├── assinar_pdf_visivel.py          # re-assinatura PAdES visível do currículo (renovação de 2031)

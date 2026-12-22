@@ -3,6 +3,8 @@
 Este repositório documenta a **cadeia completa de prova digital** da autoria dos arquivos
 `ASSINATURA-LUCAS-CAVALCANTE-DOS-SANTOS.png`, `ASSINATURA-LUCAS-CAVALCANTE-DOS-SANTOS-NEGATIVA.png`
 e `cv_br_lucas_cavalcante.pdf`, produzidos por **Lucas Cavalcante dos Santos**.
+O arquivo editável `cv_br_lucas_cavalcante.docx` acompanha o currículo como fonte
+sem assinatura própria, coberto pelo manifesto assinado e pelo carimbo de tempo.
 
 - **Origem das imagens:** obra autoral original criada em **Adobe Photoshop**
 - **Registro:** 22/08/2026 (Fortaleza, Ceará, Brasil)
@@ -30,13 +32,15 @@ sha256sum -c seguranca/CHECKSUMS.sha256   # Linux/macOS/Git Bash
 certutil -hashfile ARQUIVO SHA256         # Windows (comparar manualmente)
 ```
 
-Assinaturas PNG registradas em 2026-08-22; currículo re-assinado em 23/08/2026
-com assinatura PAdES **visível** (o hash anterior permanece no histórico Git):
+Assinaturas PNG registradas em 2026-08-22; currículo corrigido e re-assinado em
+22/12/2026 com assinatura PAdES **visível**, acompanhado do `.docx` de origem
+(os hashes anteriores permanecem no histórico Git):
 
 ```
 c2ca1c7ac3f9652fc6a6e2107072a669bec9eebfc98171c201f59f716008a0b4  assinaturas/ASSINATURA-LUCAS-CAVALCANTE-DOS-SANTOS.png
 1c146e1d435f9d361f2b26143af2f82036c2b0b0d913823f5b325fe7fa92402e  assinaturas/ASSINATURA-LUCAS-CAVALCANTE-DOS-SANTOS-NEGATIVA.png
-c0711ae967aaa4562a3d1331f9191fca446ede94ef71ac9975ad7190aa6e084e  curriculo/cv_br_lucas_cavalcante.pdf
+b59f73d6ff3f79cba605a22798c74a684a7eb6aa3aa2361933fb5a9d52761104  curriculo/cv_br_lucas_cavalcante.pdf
+14d59f8f7e958635daacf1624e0721e13b818fbc4e5536161a43a1c59de60c65  curriculo/cv_br_lucas_cavalcante.docx
 ```
 
 ## 2) Assinatura GPG
@@ -56,13 +60,15 @@ Válida até: 2028-08-22 · Chave pública: pubkey.asc neste repositório
 gpg --import seguranca/pubkey.asc
 gpg --verify seguranca/CHECKSUMS.sha256.asc seguranca/CHECKSUMS.sha256   # valida o manifesto inteiro
 gpg --verify curriculo/cv_br_lucas_cavalcante.pdf.asc curriculo/cv_br_lucas_cavalcante.pdf
+# o .docx não tem assinatura destacada: sua integridade e autoria vêm do
+# manifesto assinado abaixo + âncora OpenTimestamps
 gpg --verify assinaturas/ASSINATURA-LUCAS-CAVALCANTE-DOS-SANTOS.png.asc assinaturas/ASSINATURA-LUCAS-CAVALCANTE-DOS-SANTOS.png
 gpg --verify assinaturas/ASSINATURA-LUCAS-CAVALCANTE-DOS-SANTOS-NEGATIVA.png.asc assinaturas/ASSINATURA-LUCAS-CAVALCANTE-DOS-SANTOS-NEGATIVA.png
 ```
 
 ## 3) Assinatura PAdES embutida no PDF
 
-O currículo possui assinatura digital invisível no padrão PAdES/CMS.
+O currículo possui assinatura digital **visível** no padrão PAdES/CMS (rubrica no canto inferior direito da pág. 2).
 Abra o PDF no **Adobe Acrobat Reader → painel de Assinaturas**: mostrará que o documento
 não foi alterado desde a assinatura.
 
@@ -80,7 +86,7 @@ depende dessa etapa — as camadas GPG e OpenTimestamps são independentes.
 
 ## 4) OpenTimestamps (âncora no blockchain do Bitcoin)
 
-`CHECKSUMS.sha256.ots` carimba o manifesto completo, provando que os três hashes existiam
+`CHECKSUMS.sha256.ots` carimba o manifesto completo, provando que os quatro hashes existiam
 na data do registro — verificação **independente deste repositório e do GitHub**:
 
 ```bash
@@ -106,14 +112,26 @@ ots verify CHECKSUMS.sha256.ots -f CHECKSUMS.sha256
 > antes da confirmação, por correção de layout (retângulo da assinatura com
 > coordenadas inválidas). Prova preservada no histórico Git (commit 41271a0).
 >
-> **Geração 4 (atual):** currículo com assinatura PAdES visível corrigida —
+> **Geração 4 (histórica):** currículo com assinatura PAdES visível corrigida —
 > novo hash do PDF, manifesto atualizado e re-assinado, carimbo em
 > `seguranca/CHECKSUMS.sha256.ots`.
 > Status: **confirmado no Bitcoin** (23/08/2026) — transação `3fae9586574f1b94feec7874cc578fb3ba98f0263a06aafc024f70e3676a39ee`,
 > primeira âncora: bloco **963764**
 > (`0000000000000000000134ba3cee4f12a0566195ed358f927e7d2a62e1d3079e`, 20:32:26 UTC).
+> Prova preservada no histórico Git.
+>
+> **Geração 5 (atual):** correções no currículo (e-mail, "aos Negócios" e
+> "Jogos Digitais"), inclusão do `.docx` como fonte editável no manifesto
+> (sem assinatura própria) e reaplicação da assinatura PAdES visível na pág. 2,
+> com metadados `/Title`, `/Subject` e `/Keywords` restaurados. Novo hash do PDF,
+> novo `.asc`, manifesto com 4 entradas re-assinado e carimbo em
+> `seguranca/CHECKSUMS.sha256.ots`.
+> Status: **confirmado no Bitcoin** (22/12/2026) — transações `c39a83a595ba46bc258c975bd59443f75f1a6d9b525062afa3779f34d3a5285a`
+> e `cf7451b04bd7eef3d7e47ac5877b381a9691a59ea1737d001ce64ae9bfe4f28b`,
+> primeira âncora: bloco **981179**
+> (`000000000000000000005180ef3fb0386db1db4904c8747c5dedc6085f430415`, 13:37:23 UTC).
 > Prova embutida via `ots upgrade` e verificada de forma independente pelo script
-> `verificar_provenancia.py` contra a API da blockchain.
+> `scripts/verificar_provenancia.py` contra a API da blockchain.
 > Verificação online alternativa: https://opentimestamps.org
 
 ---
@@ -124,9 +142,9 @@ O repositório inclui um verificador que reproduz toda a cadeia de prova em um
 comando — sem instalar nada além do Python 3.8+ (**somente biblioteca padrão**):
 
 ```bash
-python seguranca/verificar_provenancia.py             # auditoria completa
-python seguranca/verificar_provenancia.py --offline   # valida sem rede
-python seguranca/verificar_provenancia.py --skip-gpg  # máquina sem GnuPG
+python scripts/verificar_provenancia.py             # auditoria completa
+python scripts/verificar_provenancia.py --offline   # valida sem rede
+python scripts/verificar_provenancia.py --skip-gpg  # máquina sem GnuPG
 ```
 
 Camadas validadas: **integridade** (cada entrada do manifesto), **autoria**
@@ -164,3 +182,10 @@ substituído no mesmo dia (Geração 3 → Geração 4), com remoção completa 
 assinatura antiga antes da nova aplicação. O arquivo anterior permanece acessível pelo
 histórico Git; o certificado é o mesmo (fingerprint §3 inalterado), verificado
 localmente: hash íntegro, texto idêntico ao original e metadados preservados.
+
+**Correções e `.docx` (22/12/2026):** o PDF foi reexportado do Word com três
+correções de texto e sem a assinatura embutida; os metadados `/Title`,
+`/Subject` e `/Keywords` do `HEAD` foram restaurados antes da nova assinatura
+PAdES visível (mesmo certificado, fingerprint §3 inalterado), e o `.docx` de
+origem foi versionado sem assinatura própria, coberto pelo manifesto assinado e
+pela Geração 5. O PDF anterior permanece acessível pelo histórico Git.

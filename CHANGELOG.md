@@ -5,6 +5,22 @@ Todas as mudanças notáveis deste repositório serão documentadas neste arquiv
 O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 e este projeto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 
+## [1.8.0] - 2026-12-22
+
+### Added
+- `curriculo/cv_br_lucas_cavalcante.docx`: fonte editável do currículo, incluída
+  em `seguranca/CHECKSUMS.sha256` (sem assinatura própria; coberta pelo manifesto
+  assinado em GPG e pelo carimbo OpenTimestamps).
+
+### Fixed
+- Correções no currículo: e-mail `cavalcanteprofissional@outlook.com`,
+  "Aplicada aos Negócios" e "Técnico em Jogos Digitais".
+
+### Changed
+- PDF re-assinado com PAdES visível na pág. 2, nova assinatura GPG destacada,
+  metadados `/Title`, `/Subject` e `/Keywords` restaurados e cadeia de provenância
+  reancorada (Geração 5 em `seguranca/PROVENANCE.md`).
+
 ## [1.7.0] - 2026-10-17
 
 ### Added
@@ -147,6 +163,7 @@ e este projeto adere ao [Semantic Versioning](https://semver.org/lang/pt-BR/).
 ### Removed
 - Diretórios `src/` e `public/`.
 
+[1.8.0]: https://github.com/cavalcanteprofissional/cavalcanteprofissional/releases/tag/v1.8.0
 [1.6.0]: https://github.com/cavalcanteprofissional/cavalcanteprofissional/releases/tag/v1.6.0
 [1.5.0]: https://github.com/cavalcanteprofissional/cavalcanteprofissional/releases/tag/v1.5.0
 [1.4.0]: https://github.com/cavalcanteprofissional/cavalcanteprofissional/releases/tag/v1.4.0
