@@ -428,11 +428,10 @@ pip install opentimestamps-client && ots verify seguranca/CHECKSUMS.sha256.ots -
 1. ⬆️ Enviei commits para [sopro](https://github.com/cavalcanteprofissional/sopro)<br>
 2. ⬆️ Enviei commits para [portfolio-cavalcante](https://github.com/cavalcanteprofissional/portfolio-cavalcante)<br>
 3. 🌿 Criei a branch `feat/busca-fila-paridade-youtube` em [voz-karaoke](https://github.com/cavalcanteprofissional/voz-karaoke)<br>
-4. ⬆️ Enviei commits para [voz-karaoke](https://github.com/cavalcanteprofissional/voz-karaoke)<br>
-5. ⬆️ Enviei commits para [observatorio-sisu-ufc](https://github.com/cavalcanteprofissional/observatorio-sisu-ufc)
+4. ⬆️ Enviei commits para [voz-karaoke](https://github.com/cavalcanteprofissional/voz-karaoke)
 <!--RECENT_ACTIVITY:end-->
 
-<sub>🕐 <!--RECENT_ACTIVITY:last_update--> Atualizado em 30/12/2026, 20:38 (BRT)</sub>
+<sub>🕐 <!--RECENT_ACTIVITY:last_update--> Atualizado em 31/12/2026, 16:55 (BRT)</sub>
 
 ---
 
